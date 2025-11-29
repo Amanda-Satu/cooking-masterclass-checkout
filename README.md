@@ -1,5 +1,22 @@
-# Vue 3 + Vite
+# Cooking Masterclass — Checkout Prototype
 
-This template should help get you started developing with Vue 3 in Vite. The template uses Vue 3 `<script setup>` SFCs, check out the [script setup docs](https://v3.vuejs.org/api/sfc-script-setup.html#sfc-script-setup) to learn more.
+A Vue 3 single-page prototype that simulates a shopping cart for Cooking Masterclass courses.
 
-Learn more about IDE Support for Vue in the [Vue Docs Scaling up Guide](https://vuejs.org/guide/scaling-up/tooling.html#ide-support).
+## Features
+- Course catalogue (local data)
+- Add to cart, increment/decrement quantity, remove item
+- Live subtotal, tax (15%), and grand total calculations
+- Sold out handling (Add disabled)
+- Responsive two-column layout (stacks on mobile)
+- Cart persisted to `localStorage`
+- No backend / no payment processing — prototype only
+
+## Installation & run
+1. Create a Vite + Vue project (or use this repository):
+   ```bash
+   npm create vite@latest cooking-masterclass-checkout -- --template vue
+   cd cooking-masterclass-checkout
+
+## Screenshot
+<img width="792" height="383" alt="image" src="https://github.com/user-attachments/assets/a9d8ff06-6730-4908-87c3-900405eeb90c" />
+
